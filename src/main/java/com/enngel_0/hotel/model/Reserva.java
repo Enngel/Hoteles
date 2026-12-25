@@ -1,4 +1,4 @@
-package com.engelnieves.hotel.model;
+package com.enngel_0.hotel.model;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.*;

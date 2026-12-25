@@ -1,6 +1,6 @@
 -- ============================================================
 -- Práctica UT8 - Gestión de Hotel
--- Alumno: Engel Nieves
+-- Alumno: Enngel_0
 -- ============================================================
 
 CREATE DATABASE IF NOT EXISTS hotel_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;

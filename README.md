@@ -1,7 +1,7 @@
 # 🏨 Hotel — Gestión de Habitaciones y Reservas
 
 > **Práctica UT8-RA9 · C.F.G.S DAW · Programación**
-> Alumno: **Engel Nieves**
+> Alumno: **Enngel_0**
 
 Aplicación web desarrollada con **Spring Boot, JPA/Hibernate, Thymeleaf y MySQL** que
 gestiona las habitaciones y reservas de un hotel.
@@ -87,7 +87,7 @@ Hoteles/
 ├── system.properties              # Java 17 para Railway
 ├── pom.xml
 └── src/main/
-    ├── java/com/engelnieves/hotel/
+    ├── java/com/enngel_0/hotel/
     │   ├── HotelApplication.java  # Clase principal
     │   ├── DataLoader.java        # CommandLineRunner (datos iniciales)
     │   ├── model/

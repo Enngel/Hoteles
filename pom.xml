@@ -12,11 +12,11 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.engelnieves</groupId>
+    <groupId>com.enngel_0</groupId>
     <artifactId>hotel</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>hotel</name>
-    <description>Práctica UT8 - Gestión de Hotel - Engel Nieves</description>
+    <description>Práctica UT8 - Gestión de Hotel - Enngel_0</description>
 
     <properties>
         <java.version>17</java.version>

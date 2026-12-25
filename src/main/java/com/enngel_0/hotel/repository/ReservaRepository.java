@@ -1,6 +1,6 @@
-package com.engelnieves.hotel.repository;
+package com.enngel_0.hotel.repository;
 
-import com.engelnieves.hotel.model.Reserva;
+import com.enngel_0.hotel.model.Reserva;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
